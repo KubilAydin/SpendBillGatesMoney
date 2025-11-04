@@ -36,7 +36,7 @@ Bill Gates'in servetini harcayabileceğiniz interaktif bir React uygulaması. 10
 
 1. Projeyi klonlayın:
 ```bash
-git clone https://github.com/kullanici-adi/spend-bill-gates-money.git
+git clone https://github.com/KubilAydin/SpendBillGatesMoney.git
 cd spend-bill-gates-money
 ```
 
@@ -160,11 +160,8 @@ Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 ## 📸 Ekran Görüntüleri
 
 ### Ana Sayfa
-![Ana Sayfa](screenshots/homepage.png)
-
-### Alışveriş Fişi
-![Alışveriş Fişi](screenshots/receipt.png)
+<img width="1200" height="750" alt="image" src="https://github.com/user-attachments/assets/c8a438e4-e5c2-48cf-9bab-1a3ecbc52c0c"/>
 
 ⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!
 
-📧 Sorularınız için: email@example.com
+📧 Sorularınız için: kubilay.aydin.aydin@gmail.com
